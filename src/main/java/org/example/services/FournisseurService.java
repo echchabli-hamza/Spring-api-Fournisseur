@@ -20,6 +20,10 @@ public interface FournisseurService {
 
     Optional<Fournisseur> getById(Long id);
 
+    List<Fournisseur> getByNom(String nom);
+
+    List<Fournisseur> getByEmailDomain(String domain);
+
 
 
 }

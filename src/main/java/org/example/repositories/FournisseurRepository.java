@@ -7,4 +7,9 @@ import java.util.List;
 
 public interface FournisseurRepository  extends JpaRepository<Fournisseur, Long> {
 
+    List<Fournisseur> findByContact(String nom);
+
+    List<Fournisseur> findByEmailEndingWith(String domain);
+
+
 }

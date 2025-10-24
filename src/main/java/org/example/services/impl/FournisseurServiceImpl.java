@@ -54,6 +54,14 @@ public class FournisseurServiceImpl implements FournisseurService {
 
     }
 
+    public List<Fournisseur> getByNom(String nom) {
+        return fr.findByContact(nom);
+    }
+
+    public List<Fournisseur> getByEmailDomain(String domain) {
+        return fr.findByEmailEndingWith(domain);
+    }
+
 
 
 

@@ -17,8 +17,8 @@ public class Fournisseur  {
     private  String societe ;
     @Column(name = "adresse", nullable = false)
     private  String adresse;
-    @Column(name = "Contact", nullable = false)
-    private String Contact;
+    @Column(name = "contact", nullable = false)
+    private String contact;
 
     @Column(name = "email", nullable = false)
     private String email ;
@@ -81,11 +81,11 @@ public class Fournisseur  {
     }
 
     public String getContact() {
-        return Contact;
+        return contact;
     }
 
     public void setContact(String contact) {
-        Contact = contact;
+        contact = contact;
     }
 
     public String getAdresse() {

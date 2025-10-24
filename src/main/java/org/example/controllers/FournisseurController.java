@@ -42,4 +42,20 @@ public class FournisseurController {
     public Optional<Fournisseur> oneById(@PathVariable Long id) {
         return fs.getById(id);
     }
+
+
+
+    @GetMapping("/search/nom")
+    public List<Fournisseur> getByNom(@RequestParam("nom") String nom) {
+        return fs.getByNom(nom);
+    }
+
+
+    @GetMapping("/search/email")
+    public List<Fournisseur> getByEmailDomain(@RequestParam("email") String domain) {
+        return fs.getByEmailDomain(domain);
+    }
+
+
+
 }
